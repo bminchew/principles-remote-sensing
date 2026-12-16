@@ -15,6 +15,9 @@ psets/
 **/ulaby_solutions/
 *solutions*
 
+# Student grades: private, never push
+grades/
+
 # Files over GitHub's 100 MB limit (~870 MB each)
 lectures/princRS_lecture00b.key
 lectures/princRS_lecture00b.pptx
