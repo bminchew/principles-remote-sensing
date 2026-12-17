@@ -526,6 +526,16 @@ Sanity checks (compare with the lossless case from before):
 	\item $\alpha = 0$ when $\varepsilon'' = 0$;
 	\item $\beta = k_0\sqrt{\varepsilon'} = k$ when $\varepsilon'' = 0$.
 \end{itemize}
+% NOTE: added 2026-12-16 (not in the handwritten notes) so that Problem Set 1 can cite it. First-order expansion of
+% Eq. (e:alpha) in eps''/eps'; checked numerically (error ~0.07% for pure water at 1.41 GHz, eps''/eps' = 0.08).
+In a low-loss medium ($\varepsilon''/\varepsilon' \ll 1$), expanding the square root in Eq.~\eqref{e:alpha}, $\sqrt{1 + x^2} \approx 1 + x^2/2$ with $x = \varepsilon''/\varepsilon'$, gives
+\begin{equation}
+	\label{e:alpha_lowloss}
+	\alpha \approx \frac{k_0\,\varepsilon''}{2\sqrt{\varepsilon'}},
+	\qquad
+	\delta_p = \frac{1}{2\alpha} \approx \frac{\sqrt{\varepsilon'}}{k_0\,\varepsilon''} = \frac{\lambda_0\sqrt{\varepsilon'}}{2\pi\,\varepsilon''},
+\end{equation}
+where $\lambda_0$ is the wavelength in free space, and $\beta \approx k_0\sqrt{\varepsilon'}$ as in the lossless case.
 
 \subsubsection{Connecting to the index of refraction}
 \label{s:index}

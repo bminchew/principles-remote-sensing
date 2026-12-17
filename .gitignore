@@ -9,6 +9,8 @@ Synthetic Aperture Radar Polarimetry*.pdf
 letters4visitors/
 project/
 psets/
+# NOTE (2026-12-16): psets/hw1/ge158_2027_pset1* is a draft rewrite of Problem Set 1 that the
+# instructor has NOT yet reviewed. It must be reviewed before it is assigned.
 
 # Pset solutions: never push (students can see the repo), even if psets/ is un-ignored
 **/solutions/
